@@ -1,12 +1,12 @@
 {
 	"name": "unsolicited-comments",
-	"version": "0.2.1",
+	"version": "0.2.2",
 	"description": "Code that explains itself.",
 	"displayName": "unsolicited-comments",
 	"license": "MIT",
 	"repository": "justinkek/unsolicited-comments",
 	"ai-plugin-sdk": {
-		"version": "0.9.6"
+		"version": "0.9.7"
 	},
 	"author": {
 		"name": "Justin Kek",
