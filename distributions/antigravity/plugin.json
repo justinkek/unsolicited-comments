@@ -1,0 +1,27 @@
+{
+	"name": "unsolicited-comments",
+	"version": "0.2.0",
+	"description": "Code that explains itself.",
+	"displayName": "unsolicited-comments",
+	"license": "MIT",
+	"repository": "justinkek/unsolicited-comments",
+	"ai-plugin-sdk": {
+		"version": "0.9.5"
+	},
+	"author": {
+		"name": "Justin Kek",
+		"email": "justinkekjq@gmail.com"
+	},
+	"ships": [
+		"rules"
+	],
+	"hooks": {
+		"session_start": [
+			"load-rules.sh"
+		],
+		"before_tool": [
+			"refuse-a-comment.sh"
+		]
+	},
+	"settings": {}
+}

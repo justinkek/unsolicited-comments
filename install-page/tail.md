@@ -1,3 +1,6 @@
+Each page carries the steps to update and to uninstall as well. The README in
+the folder above it holds every client it serves, in one place.
+
 ## Which version is installed
 
     claude plugin list
