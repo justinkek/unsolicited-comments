@@ -9,11 +9,11 @@
 					},
 					{
 						"type": "command",
-						"command": "bash \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/load-rules.sh\""
+						"command": "bash \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/unless-paused.sh\" \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/load-rules.sh\""
 					},
 					{
 						"type": "command",
-						"command": "bash \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/mark-session-started.sh\""
+						"command": "bash \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/unless-paused.sh\" \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/mark-session-started.sh\""
 					}
 				]
 			}
@@ -23,7 +23,7 @@
 				"hooks": [
 					{
 						"type": "command",
-						"command": "bash \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/refuse-a-comment.sh\""
+						"command": "bash \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/unless-paused.sh\" \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/refuse-a-comment.sh\""
 					}
 				]
 			}
@@ -33,15 +33,15 @@
 				"hooks": [
 					{
 						"type": "command",
-						"command": "bash \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/note-a-new-version.sh\""
+						"command": "bash \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/unless-paused.sh\" \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/note-a-new-version.sh\""
 					},
 					{
 						"type": "command",
-						"command": "bash \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/print-session-start-if-missed.sh\""
+						"command": "bash \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/unless-paused.sh\" \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/print-session-start-if-missed.sh\""
 					},
 					{
 						"type": "command",
-						"command": "bash \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/replay-notes.sh\""
+						"command": "bash \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/unless-paused.sh\" \"/opt/unsolicited-comments/distributions/claude-code-cloud/hooks/replay-notes.sh\""
 					}
 				]
 			}
