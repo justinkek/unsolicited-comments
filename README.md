@@ -33,6 +33,20 @@ moved or re-indented, is not a new one.
 
 ## Installing
 
-[INSTALL.md](INSTALL.md) has a page per client, and
-[COMPATIBILITY.md](COMPATIBILITY.md) says what runs where. The refusal is a hook,
-so a client that runs no hooks gets the rules and nothing enforcing them.
+<!-- ai-plugin-sdk install -->
+
+Copy/paste into your CLI prompt:
+
+```text
+Install the unsolicited-comments plugin from https://github.com/justinkek/unsolicited-comments, refer to the repo's INSTALL.md for instructions.
+```
+
+Or 🔗 [check the installation instructions](INSTALL.md).
+
+See 🔗 [product compatibility](COMPATIBILITY.md) for what installation,
+hooks and reloads support on each product and surface.
+
+<!-- ai-plugin-sdk install end -->
+
+The refusal is a hook, so a client that runs no hooks gets the rules and
+nothing enforcing them.
